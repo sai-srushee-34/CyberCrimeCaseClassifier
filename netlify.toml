@@ -1,0 +1,4 @@
+[build]
+  # The static frontend lives in templates/ (Flask's template folder).
+  publish = "templates"
+  functions = "netlify/functions"
