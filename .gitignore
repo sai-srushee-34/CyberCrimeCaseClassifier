@@ -45,3 +45,6 @@ $RECYCLE.BIN/
 
 # Streamlit config / cache
 .streamlit/secrets.toml
+
+# Local Netlify folder
+.netlify
